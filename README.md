@@ -4,6 +4,7 @@ Spring boot backend with Swift fronend for iOS app.
 
 
 MVP overwiew
+```
 (Offline on ios working version)
 ┌──────────────────┐
 │ SwiftUI App      │
@@ -24,11 +25,14 @@ MVP overwiew
 │ WidgetKit        │
 │ Widget Renderer  │
 └──────────────────┘
+```
 
 
 
 In the (most probably NEVER) future
 Application project overview
+
+```
 ┌───────────────────────┐
 │       iPhone/iPad     │
 │                       │
@@ -58,3 +62,4 @@ Application project overview
 ┌───────────────────────┐
 │      PostgreSQL       │
 └───────────────────────┘
+```
